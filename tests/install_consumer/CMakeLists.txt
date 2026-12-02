@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-sfm-flow-meter authors
 # A project outside the source tree that uses only the installed package:
 # find_package(sfm_flow_meter) and sfm_flow_meter::sfm_flow_meter. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)

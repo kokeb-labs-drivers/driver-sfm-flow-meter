@@ -36,3 +36,12 @@ version bump (a minor bump before 1.0).
   when its pointer was refused. `Gas::N2` is offered at the air scale on every SF05 part. The fuzz target asserts
   invariants 9, 13 and 16 as documented and has a seventeenth for the temperature band.
 - Not verified on hardware; the SFM6000D protocol is preliminary. See the contract page.
+- Declares its hardware level in `driver.yml` (`hardware.level: H0`, host model only) and in the README badge; nothing
+  in this driver is verified on a chip.
+
+### Changed
+
+- Takes driver-template #45: `tools/preflight.sh --container` also runs the ESP32 example builds and the MISRA scan, and
+  the host tests accept the GCC 10 floor.
+- Builds and passes its tests with the declared compiler floor, GCC 10 and Clang 13 (`language.compilers`), as the
+  weekly floor job checks.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file bad_family_mask.cpp
  * @brief Must not compile. EXPECT: bad family mask

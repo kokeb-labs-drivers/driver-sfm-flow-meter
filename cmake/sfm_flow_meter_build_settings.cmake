@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-sfm-flow-meter authors
 #===============================================================================
 # SFM_FLOW_METER driver: build settings
 #===============================================================================

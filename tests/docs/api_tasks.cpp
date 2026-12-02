@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file api_tasks.cpp
  * @brief The API guide's code: one snippet per task, compiled against the current headers.

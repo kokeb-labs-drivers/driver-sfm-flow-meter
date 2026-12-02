@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file sf04_needs_stretch.cpp
  * @brief Must not compile. EXPECT: ReadStretch

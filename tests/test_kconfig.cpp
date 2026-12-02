@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file test_kconfig.cpp
  * @brief `KconfigDefaults()` without Kconfig equals `Config{}`; with CONFIG_

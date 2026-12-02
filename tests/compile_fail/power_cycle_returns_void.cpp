@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file power_cycle_returns_void.cpp
  * @brief Must not compile. EXPECT: PowerCycle

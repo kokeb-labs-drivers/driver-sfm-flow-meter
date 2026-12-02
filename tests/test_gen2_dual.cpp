@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file test_gen2_dual.cpp
  * @brief The SFM3304 (SF06 generation 2) and the SFM3505 (two flows) against

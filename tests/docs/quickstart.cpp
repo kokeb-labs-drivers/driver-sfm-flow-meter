@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file quickstart.cpp
  * @brief The Quickstart and README example: identify an SFM3003-300-CL, start air, read one sample.
