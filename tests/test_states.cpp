@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file test_states.cpp
  * @brief The state machine: every call in every state, with the result written

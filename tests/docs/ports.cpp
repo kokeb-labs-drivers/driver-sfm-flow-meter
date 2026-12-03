@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file ports.cpp
  * @brief Port snippets of the Porting page: a port with every optional hook, and the reset hooks.

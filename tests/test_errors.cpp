@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file test_errors.cpp
  * @brief Every `Error` has a name and is returned by some call; `Result`

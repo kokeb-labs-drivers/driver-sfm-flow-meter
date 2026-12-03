@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file test_sf06.cpp
  * @brief The SF06 family (SFM4300, SFM3003, SFM3013, SFM3019, SFM3119) against

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file fuzz_sfm_flow_meter.cpp
  * @brief Fuzz target: the driver over a bus whose behaviour the fuzzer

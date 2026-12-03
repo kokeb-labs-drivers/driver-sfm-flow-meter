@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file model_sfm.hpp
  * @brief A model of the sensors, written from the datasheets without the

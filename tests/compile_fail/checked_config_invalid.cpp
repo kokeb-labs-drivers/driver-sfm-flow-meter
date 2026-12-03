@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file checked_config_invalid.cpp
  * @brief Must not compile. EXPECT: ConfigIsInvalid|constant expression

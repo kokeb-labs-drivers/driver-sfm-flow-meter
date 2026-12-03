@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-sfm-flow-meter authors
 /**
  * @file test_parts.cpp
  * @brief The part table against the hand-typed datasheet values, the CRC
