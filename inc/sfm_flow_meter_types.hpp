@@ -2,7 +2,7 @@
  * @file sfm_flow_meter_types.hpp
  * @brief Public types of the SFM flow meter driver: errors, `Result<T>`, the
  * families, variants and gases, the `Sample`, and `Config`.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

@@ -3,7 +3,7 @@
  * @brief The six protocol policies: pure `constexpr` functions that turn an
  * operation into a `Plan` of bus steps and decode what the sensor sent back. No
  * I/O, no state.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

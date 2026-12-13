@@ -1,7 +1,7 @@
 /**
  * @file sfm_flow_meter.hpp
  * @brief SFM flow meter driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

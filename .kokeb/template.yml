@@ -12,7 +12,7 @@ description: "C++20 driver for the Sensirion SFM family of I2C mass flow meters 
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-sfm-flow-meter"
-author: "The driver-sfm-flow-meter authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: null
 platforms: [host, esp32]

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-sfm-flow-meter authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_sf04.cpp
  * @brief The SFM4100 (SF04 family): clock-stretching read, calibration field,

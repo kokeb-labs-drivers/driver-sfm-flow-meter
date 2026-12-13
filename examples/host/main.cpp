@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-sfm-flow-meter authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file main.cpp
  * @brief Host example: the driver against a simulated sensor, three scenarios, no hardware.

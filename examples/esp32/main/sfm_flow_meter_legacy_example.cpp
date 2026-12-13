@@ -2,7 +2,7 @@
  * @file sfm_flow_meter_legacy_example.cpp
  * @brief An SFM3400-AW (5 V, legacy command set): flow and temperature, and the recovery the family
  * needs.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * The legacy parts have no status word and no soft reset command you can rely on. The driver counts
  * errors in a row and, at the limit, reports `StateUnknown`; this loop then calls `HardReset()`

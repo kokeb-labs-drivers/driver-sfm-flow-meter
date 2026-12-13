@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-sfm-flow-meter authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file port_without_delay.cpp
  * @brief Must not compile. EXPECT: must implement

@@ -15,7 +15,7 @@ site_name: SFM_FLOW_METER Driver
 site_description: >-
   C++20 driver for the Sensirion SFM family of I2C mass flow meters (SFM3000 to SFM6000D).
 repo_url: https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter
-copyright: Copyright (c) 2026 The driver-sfm-flow-meter authors
+copyright: Copyright (c) 2026 Kokeb Labs
 docs_dir: ../docs
 # Repository knowledge pages, managed by the template: read in the repository, linked from the skills, not in the site.
 not_in_nav: |

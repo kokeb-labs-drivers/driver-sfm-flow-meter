@@ -2,7 +2,7 @@
  * @file esp32_sfm_flow_meter_port.hpp
  * @brief ESP-IDF port for the SFM flow meter driver: i2c_master for the bus, GPIO for the optional
  * reset and power pins, esp_rom delays, esp_timer for the clock and ESP_LOG for the log hook.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Start from this file for any ESP-IDF target. The pins are in Esp32SfmFlowMeterPins; the defaults
  * match the wiring table in examples/esp32/README.md. The port implements every optional hook, so

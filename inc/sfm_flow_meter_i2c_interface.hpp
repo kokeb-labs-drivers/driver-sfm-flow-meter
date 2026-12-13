@@ -3,7 +3,7 @@
  * @file sfm_flow_meter_i2c_interface.hpp
  * @brief The I2C port of the SFM flow meter driver: the CRTP base, the `I2cPort` concept and the
  * bus requirements of every supported family.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from

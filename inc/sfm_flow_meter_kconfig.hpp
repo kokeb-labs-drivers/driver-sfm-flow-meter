@@ -2,7 +2,7 @@
  * @file sfm_flow_meter_kconfig.hpp
  * @brief Optional ESP-IDF layer: a `Config` built from the
  * `CONFIG_SFM_FLOW_METER_*` Kconfig options.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details
