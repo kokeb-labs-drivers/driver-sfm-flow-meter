@@ -2,7 +2,7 @@
  * @file sfm_flow_meter_registers.hpp
  * @brief Command codes, status-word helpers and the CRC-8 of the SFM flow
  * meters.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

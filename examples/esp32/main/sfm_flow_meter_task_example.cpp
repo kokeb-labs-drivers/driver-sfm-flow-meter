@@ -2,7 +2,7 @@
  * @file sfm_flow_meter_task_example.cpp
  * @brief An SFM4300-20-B mixture measurement with the waits owned by a FreeRTOS task, and a live
  * update of the oxygen fraction.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * The calls return the wait the driver owes the chip; this task sleeps for it (`vTaskDelay`) and
  * lets other tasks run, then calls `Poll()`. Nothing in the driver blocks.

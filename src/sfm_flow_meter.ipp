@@ -2,7 +2,7 @@
  * @file sfm_flow_meter.ipp
  * @brief SFM flow meter driver implementation, included by
  * `sfm_flow_meter.hpp`.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * The plans and decoders are in `sfm_flow_meter_protocols.hpp`; this file runs

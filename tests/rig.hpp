@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-sfm-flow-meter authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file rig.hpp
  * @brief A driver, its port and the chip model of one part, built together for

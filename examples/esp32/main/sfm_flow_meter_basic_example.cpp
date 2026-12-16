@@ -1,7 +1,7 @@
 /**
  * @file sfm_flow_meter_basic_example.cpp
  * @brief Identify an SFM3003-300-CL, start an air measurement and log the flow twice a second.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Wiring: examples/esp32/README.md. The blocking calls are used: `EnsureInitialized()` and the
  * calls that return a wait finish through the port's `DelayUs()`. Every `Result` is checked and

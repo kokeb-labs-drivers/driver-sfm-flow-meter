@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-sfm-flow-meter authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_version.cpp
  * @brief The version getters follow the generated sfm_flow_meter_version.h, so

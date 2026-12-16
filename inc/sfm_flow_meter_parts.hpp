@@ -2,7 +2,7 @@
  * @file sfm_flow_meter_parts.hpp
  * @brief The table of supported parts: one row of data per variant, the
  * lookups, `Validate()` and the unit conversions.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

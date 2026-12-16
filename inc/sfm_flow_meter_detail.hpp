@@ -2,7 +2,7 @@
  * @file sfm_flow_meter_detail.hpp
  * @brief Compile-time helpers of the SFM_FLOW_METER driver: typed integer
  * literals, exact hook matching, typed register fields and enumeration checks.
- * @copyright Copyright (c) 2026 The driver-sfm-flow-meter authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

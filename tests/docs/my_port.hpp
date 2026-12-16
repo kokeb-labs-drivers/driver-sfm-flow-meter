@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-sfm-flow-meter authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file my_port.hpp
  * @brief The port the documentation pages show: the smallest port that runs a part of the SFM3xxx

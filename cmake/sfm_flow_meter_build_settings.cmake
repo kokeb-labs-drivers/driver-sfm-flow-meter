@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-sfm-flow-meter authors
+# Copyright (c) 2026 Kokeb Labs
 #===============================================================================
 # SFM_FLOW_METER driver: build settings
 #===============================================================================
