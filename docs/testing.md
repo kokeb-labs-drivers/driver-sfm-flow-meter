@@ -29,6 +29,7 @@ ctest --test-dir build --output-on-failure
 | [`tests/test_sf05.cpp`](../tests/test_sf05.cpp) | Legacy pointer commands, EEPROM scale, first-byte rule, restart before read, temperature by pointer, the two-pointer serial number and the SFM3000 whose 0x31AF is refused, oxygen refused on the SFM3200 and SFM4200 and nitrogen at the air scale where listed, getters cleared after a failed call, the error limit leading to `StateUnknown` and a caller's `HardReset()` |
 | [`tests/test_sf04.cpp`](../tests/test_sf04.cpp) | SFM4100: trigger bytes, stretching read, one gas per address |
 | [`tests/test_sfx.cpp`](../tests/test_sfx.cpp) | SFM6000D: every `[P]` fact has a test that flips it |
+| [`tests/test_limits.cpp`](../tests/test_limits.cpp) | Supply, clock and timing figures of the hardware page, the last oxygen fraction and the edges of the range check |
 | [`tests/test_states.cpp`](../tests/test_states.cpp) | The state machine: every call in every state, `Busy`, `StateUnknown`, `Poll()` |
 | [`tests/test_errors.cpp`](../tests/test_errors.cpp) | The base `Error` values are 0 to 9; every error value (16 and up) is returned by some call |
 | [`tests/test_kconfig.cpp`](../tests/test_kconfig.cpp) | `KconfigDefaults()` with and without `CONFIG_` values |
