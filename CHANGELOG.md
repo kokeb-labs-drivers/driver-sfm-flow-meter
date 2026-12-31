@@ -6,6 +6,12 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Breaking
+
+- A `DelayUs()`, `NowUs()`, `Log()`, `ReadStretch()`, `WriteGeneralCall()`, `PowerCycle()` or `SetResetPin()` hook
+  with the wrong parameters is a compile error. It was taken for a missing hook and never called. A port with such a
+  member under a hook's name must correct its signature or rename it.
+
 ### Added
 
 - One C++20 driver for the Sensirion SFM digital mass flow meters on I2C, 32 variants in six protocol families: SF06
