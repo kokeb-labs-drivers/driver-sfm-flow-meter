@@ -39,24 +39,28 @@ namespace detail {
 // Optional hooks: a `Declares*` concept only tests the name, the `Has*` concept
 // the exact signature, `noexcept` and the result type; the driver rejects a
 // hook that is declared but does not match (KB-CPP20-007).
+// The address finds a hook with any parameters; the call finds an overloaded one, whose address
+// alone is ambiguous.
 
 /// The port declares something called `DelayUs`.
 template <typename Port>
-concept DeclaresDelayUs = requires(Port& port) { port.DelayUs(uint32_t{0}); };
+concept DeclaresDelayUs =
+    requires { &Port::DelayUs; } || requires(Port& port) { port.DelayUs(uint32_t{0}); };
 /// The port waits: `void DelayUs(uint32_t us) noexcept`.
 template <typename Port>
 concept HasDelayUs = requires { ExactHook<Port, void(uint32_t) noexcept>::Take(&Port::DelayUs); };
 
 /// The port declares something called `NowUs`.
 template <typename Port>
-concept DeclaresNowUs = requires(Port& port) { port.NowUs(); };
+concept DeclaresNowUs = requires { &Port::NowUs; } || requires(Port& port) { port.NowUs(); };
 /// The port has a free-running clock: `uint32_t NowUs() noexcept`.
 template <typename Port>
 concept HasNowUs = requires { ExactHook<Port, uint32_t() noexcept>::Take(&Port::NowUs); };
 
 /// The port declares something called `Log`.
 template <typename Port>
-concept DeclaresLog = requires(Port& port) { port.Log(LogLevel::Info, ""); };
+concept DeclaresLog =
+    requires { &Port::Log; } || requires(Port& port) { port.Log(LogLevel::Info, ""); };
 /// The port takes log lines: `void Log(LogLevel, const char*) noexcept`.
 template <typename Port>
 concept HasLog =
@@ -64,8 +68,9 @@ concept HasLog =
 
 /// The port declares something called `ReadStretch`.
 template <typename Port>
-concept DeclaresReadStretch =
-    requires(Port& port, uint8_t* data) { port.ReadStretch(uint8_t{0}, data, std::size_t{0}); };
+concept DeclaresReadStretch = requires {
+  &Port::ReadStretch;
+} || requires(Port& port, uint8_t* data) { port.ReadStretch(uint8_t{0}, data, std::size_t{0}); };
 /// The port reads with clock stretching: `bool ReadStretch(uint8_t, uint8_t*,
 /// size_t) noexcept` and `static constexpr bool kClockStretch = true`.
 template <typename Port>
@@ -75,7 +80,8 @@ concept HasReadStretch = requires {
 
 /// The port declares something called `WriteGeneralCall`.
 template <typename Port>
-concept DeclaresGeneralCall = requires(Port& port) { port.WriteGeneralCall(uint8_t{0}); };
+concept DeclaresGeneralCall = requires { &Port::WriteGeneralCall; } ||
+                              requires(Port& port) { port.WriteGeneralCall(uint8_t{0}); };
 /// The port sends general calls: `bool WriteGeneralCall(uint8_t) noexcept`.
 template <typename Port>
 concept HasGeneralCall =
@@ -83,14 +89,16 @@ concept HasGeneralCall =
 
 /// The port declares something called `PowerCycle`.
 template <typename Port>
-concept DeclaresPowerCycle = requires(Port& port) { port.PowerCycle(); };
+concept DeclaresPowerCycle =
+    requires { &Port::PowerCycle; } || requires(Port& port) { port.PowerCycle(); };
 /// The port cycles the sensor supply: `bool PowerCycle() noexcept`.
 template <typename Port>
 concept HasPowerCycle = requires { ExactHook<Port, bool() noexcept>::Take(&Port::PowerCycle); };
 
 /// The port declares something called `SetResetPin`.
 template <typename Port>
-concept DeclaresResetPin = requires(Port& port) { port.SetResetPin(true); };
+concept DeclaresResetPin =
+    requires { &Port::SetResetPin; } || requires(Port& port) { port.SetResetPin(true); };
 /// The port drives /RES: `bool SetResetPin(bool asserted) noexcept`.
 template <typename Port>
 concept HasResetPin = requires { ExactHook<Port, bool(bool) noexcept>::Take(&Port::SetResetPin); };
