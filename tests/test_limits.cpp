@@ -53,24 +53,24 @@ TEST_CASE("limits: supply, clock and timings equal the hardware page's tables") 
   constexpr Times k4200{2000, 0, 100000, 100000, 0};
   constexpr Times k4100{20000, 20000, 0, 500000, 0};
   constexpr Times k6000{30000, 30000, 12000, 1000000, 0};
-  constexpr Electrical e4300{3000, 5500, 1000000};
-  constexpr Electrical e3xxx{2700, 5500, 1000000};
-  constexpr Electrical e05{4750, 5250, 400000};
+  constexpr Electrical kSupply4300{3000, 5500, 1000000};
+  constexpr Electrical kSupply3xxx{2700, 5500, 1000000};
+  constexpr Electrical kSupply05{4750, 5250, 400000};
   for (const V v : {V::SFM4300_20_B, V::SFM4300_20_O, V::SFM4300_20_P, V::SFM4300_50_B,
                     V::SFM4300_50_O, V::SFM4300_50_P}) {
-    Expect(v, k4300, e4300);
+    Expect(v, k4300, kSupply4300);
   }
   for (const V v : {V::SFM3003_300_CL, V::SFM3003_300_CE, V::SFM3003_300_CET, V::SFM3013_300_CL,
                     V::SFM3013_300_CLM, V::SFM3019_200_CL, V::SFM3119_240_CL}) {
-    Expect(v, k3xxx, e3xxx);
+    Expect(v, k3xxx, kSupply3xxx);
   }
   Expect(V::SFM3304_250_D, k3304, {3150, 3450, 1000000});
   Expect(V::SFM3505_300, k3505, {3200, 3400, 1000000});
   Expect(V::SFM3505_300_X, k3505, {3200, 3400, 1000000});
-  Expect(V::SFM3000_200_C, k3000, e05);
+  Expect(V::SFM3000_200_C, k3000, kSupply05);
   for (const V v :
        {V::SFM3200, V::SFM3200_AW, V::SFM3300_D, V::SFM3300_AW, V::SFM3400_D, V::SFM3400_AW}) {
-    Expect(v, k3x00, e05);
+    Expect(v, k3x00, kSupply05);
   }
   Expect(V::SFM4200, k4200, {4750, 5250, 100000});
   for (const V v : {V::SFM4100_AIR, V::SFM4100_O2, V::SFM4100_CO2, V::SFM4100_N2O, V::SFM4100_AR}) {
