@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -1024,15 +1024,15 @@ optional pieces around it, and only <code>examples/&lt;platform&gt;/</code> hold
 <tbody>
 <tr>
 <td>Host (Linux, macOS, Windows)</td>
-<td>the port of the sensor model, <a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/bd8998f6d216c5135dde3efa414350701ca9ee6f/tests/model_sfm.hpp"><code>tests/model_sfm.hpp</code></a> (a simulated sensor)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/bd8998f6d216c5135dde3efa414350701ca9ee6f/examples/host/README.md"><code>examples/host/</code></a></td>
+<td>the port of the sensor model, <a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/eb2e146593ce4eea41ed9cf146304b4649416e55/tests/model_sfm.hpp"><code>tests/model_sfm.hpp</code></a> (a simulated sensor)</td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/eb2e146593ce4eea41ed9cf146304b4649416e55/examples/host/README.md"><code>examples/host/</code></a></td>
 <td>Plain CMake</td>
 <td>yes, run as a test</td>
 </tr>
 <tr>
 <td>ESP32 (ESP-IDF)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/bd8998f6d216c5135dde3efa414350701ca9ee6f/examples/esp32/main/esp32_sfm_flow_meter_port.hpp"><code>examples/esp32/main/esp32_sfm_flow_meter_port.hpp</code></a>, every optional hook</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/bd8998f6d216c5135dde3efa414350701ca9ee6f/examples/esp32/README.md"><code>examples/esp32/</code></a>, three apps</td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/eb2e146593ce4eea41ed9cf146304b4649416e55/examples/esp32/main/esp32_sfm_flow_meter_port.hpp"><code>examples/esp32/main/esp32_sfm_flow_meter_port.hpp</code></a>, every optional hook</td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/eb2e146593ce4eea41ed9cf146304b4649416e55/examples/esp32/README.md"><code>examples/esp32/</code></a>, three apps</td>
 <td>Root <code>CMakeLists.txt</code> under <code>ESP_PLATFORM</code> (component)</td>
 <td>compiled only; never run on a sensor</td>
 </tr>
@@ -1051,7 +1051,7 @@ repository as a component (a repository scaffolded without the ESP32 platform ad
 template when it needs it). Zephyr modules, Arduino library manifests and PlatformIO manifests are added only when a
 product needs them, and an example is added only together with a CI job that builds it.</p>
 <h2 id="add-a-platform">Add a platform<a class="headerlink" href="#add-a-platform" title="Permanent link">&para;</a></h2>
-<p>The <a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/bd8998f6d216c5135dde3efa414350701ca9ee6f/.claude/skills/add-port/SKILL.md"><code>add-port</code> skill</a> has
+<p>The <a href="https://github.com/kokeb-labs-drivers/driver-sfm-flow-meter/blob/eb2e146593ce4eea41ed9cf146304b4649416e55/.claude/skills/add-port/SKILL.md"><code>add-port</code> skill</a> has
 the details per MCU. In short:</p>
 <ol>
 <li>Create <code>examples/&lt;platform&gt;/</code> with the port (<code>&lt;platform&gt;_sfm_flow_meter_port.hpp</code>), a small example program and a
