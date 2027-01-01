@@ -14,6 +14,9 @@ version bump (a minor bump before 1.0).
 
 ### Added
 
+- Tests of the register and table values, limits and edges. Mutation testing is now a check of the CI gate at
+  the standard level (80 % kill rate); mutants that cannot change behaviour are listed with their reason in
+  `_config/mutation-equivalents.yml`.
 - One C++20 driver for the Sensirion SFM digital mass flow meters on I2C, 32 variants in six protocol families: SF06
   (SFM4300, SFM3003 with -CET, SFM3013, SFM3019, SFM3119), SF06 gen 2 (SFM3304), SF06 dual (SFM3505), SF05
   (SFM3000, SFM3200, SFM3300, SFM3400, SFM4200), SF04 (SFM4100) and the preliminary SFM6000D.

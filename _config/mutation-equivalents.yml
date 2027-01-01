@@ -1,0 +1,62 @@
+---
+# Mutants that cannot change what the unit tests observe, each with its reason (ci-tools ru-mutation,
+# `equivalents_file`). An id that no longer matches a mutant fails the run: remove it with the code.
+equivalent:
+  - id: m-fc4656a753d0
+    reason: "sfm_flow_meter.hpp:48 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-ff40b676ecec
+    reason: "sfm_flow_meter.hpp:48 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-1fd46d240adc
+    reason: "sfm_flow_meter.hpp:55 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-ca756e97c351
+    reason: "sfm_flow_meter.hpp:63 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-1cb13010a21b
+    reason: "sfm_flow_meter.hpp:73 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-2b4afffa3672
+    reason: "sfm_flow_meter.hpp:73 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-b61de90282e9
+    reason: "sfm_flow_meter.hpp:73 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-e16ef97111b7
+    reason: "sfm_flow_meter.hpp:79 lcr-and: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-4bce3c7ee3cd
+    reason: "sfm_flow_meter.hpp:84 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-497df7b36700
+    reason: "sfm_flow_meter.hpp:93 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-3bef2fb14da9
+    reason: "sfm_flow_meter.hpp:101 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-b89ba195a5b2
+    reason: "sfm_flow_meter.hpp:101 bool-true: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-aa11b359da9e
+    reason: "sfm_flow_meter.hpp:183 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-c074e63e604e
+    reason: "sfm_flow_meter.hpp:183 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-ae40ccc4a5f9
+    reason: "sfm_flow_meter.hpp:185 neg: edits a static_assert that still holds: no code is generated from it"
+  - id: m-4798760e1cb7
+    reason: "sfm_flow_meter.hpp:189 neg: edits a static_assert that still holds: no code is generated from it"
+  - id: m-8505d445063b
+    reason: "sfm_flow_meter_detail.hpp:87 lcr-and: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-5eedf814ae58
+    reason: "sfm_flow_meter_detail.hpp:149 ror-gt: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-9f3101ac5794
+    reason: "sfm_flow_meter_detail.hpp:149 ror-lt: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-ca63b029efce
+    reason: "sfm_flow_meter_detail.hpp:149 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-8c3e28c7971f
+    reason: "sfm_flow_meter_i2c_interface.hpp:113 lcr-and: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-46402bb7530e
+    reason: "sfm_flow_meter_parts.hpp:149 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-dd124d046cf2
+    reason: "sfm_flow_meter_parts.hpp:161 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-b9cdee779ad8
+    reason: "sfm_flow_meter_parts.hpp:853 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-63a41cf08002
+    reason: "sfm_flow_meter_parts.hpp:855 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-45abad4818cb
+    reason: "sfm_flow_meter_parts.hpp:860 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-ec0c05a37305
+    reason: "sfm_flow_meter_parts.hpp:869 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-0c9a993cf4e7
+    reason: "sfm_flow_meter_parts.hpp:871 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-6c8de3572c3b
+    reason: "sfm_flow_meter_parts.hpp:871 const: edits a static_assert that still holds: no code is generated from it"
